@@ -222,10 +222,10 @@ export default function SitePage() {
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
-                href="/auth/sign-up"
+                href="https://youtu.be/LWjs5ZRWhbQ"
                 className="inline-flex items-center justify-center gap-2 rounded-md bg-[#10243e] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#183455]"
               >
-                Conhecer o sistema
+                Demonstração do sistema
 
                 <ArrowRight className="h-4 w-4" />
               </Link>
